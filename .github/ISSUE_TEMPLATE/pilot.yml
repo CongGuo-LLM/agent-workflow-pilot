@@ -1,0 +1,19 @@
+name: Agent 试点需求
+description: 提交一项有明确验收条件的试点需求
+title: "[Pilot] "
+labels: ["agent-pilot"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 目标
+      description: 描述调用方遇到的问题和希望的行为。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收条件
+      description: 描述可观察的结果和需要保留的现有行为。
+    validations:
+      required: true
